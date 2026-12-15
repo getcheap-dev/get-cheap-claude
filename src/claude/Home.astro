@@ -43,9 +43,9 @@ const time = (stamp: string) => stamp.slice(0, 16).replace('T', ' ') + ' UTC'
             <tr><th scope="row">{t.samples}</th>{board.rows.map(({row}) => <td>{row.sample_size}</td>)}</tr>
             <tr><th scope="row">{t.security}</th>{board.rows.map(({security}) => <td>{security === null ? '—' : security + ' / 4'}</td>)}</tr>
             <tr>
-              <th scope="row">{t.agreement}</th>
+              <th scope="row">{t.probeRate}</th>
               {board.rows.map(({probe}) => <td>{probe ?
-                <>{probe.agree} / {probe.total}<small><time datetime={probe.time}>{time(probe.time)}</time></small></> : '—'}</td>)}
+                <>{(probe.agree*100/probe.total).toFixed(1)}% · {probe.agree} / {probe.total}<small><time datetime={probe.time}>{time(probe.time)}</time></small></> : '—'}</td>)}
             </tr>
             <tr><th scope="row">{t.inputRate}<small>{t.perMillion}</small></th>
               {board.rows.map(({price}) => <td>{price ? price.currency + ' ' + amount(price.input,locale) : '—'}</td>)}
