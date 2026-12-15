@@ -1,5 +1,6 @@
 ---
 import type { RelaySitesCopy } from '../site'
+import Probe from '../Probe.astro'
 import Choice from '../Choice.astro'
 import { boards, pct, type Board } from '../data'
 import { visit } from '../site'
@@ -44,8 +45,7 @@ const time = (stamp: string) => stamp.slice(0, 16).replace('T', ' ') + ' UTC'
             <tr><th scope="row">{t.security}</th>{board.rows.map(({security}) => <td>{security === null ? '—' : security + ' / 4'}</td>)}</tr>
             <tr>
               <th scope="row">{t.probeRate}</th>
-              {board.rows.map(({probe}) => <td>{probe ?
-                <>{(probe.agree*100/probe.total).toFixed(1)}% · {probe.agree} / {probe.total}<small><time datetime={probe.time}>{time(probe.time)}</time></small></> : '—'}</td>)}
+              {board.rows.map(({probe}) => <td><Probe t={t} probe={probe}/>{probe && <small><time datetime={probe.time}>{time(probe.time)}</time></small>}</td>)}
             </tr>
             <tr><th scope="row">{t.inputRate}<small>{t.perMillion}</small></th>
               {board.rows.map(({price}) => <td>{price ? price.currency + ' ' + amount(price.input,locale) : '—'}</td>)}
