@@ -3,10 +3,10 @@
   "site": "claude",
   "brand": "Get Cheap Claude",
   "origin": "https://getcheapclaude.dev",
-  "date": "2026-12-14",
-  "version": "public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378",
-  "archive": "https://folkbench.com/data/v1/daily/2026-12-14.json",
-  "readme": "# Get Cheap Claude · Claude 中转站测评与 API 线路对比\n\n2026-12-14 · [getcheapclaude.dev](https://getcheapclaude.dev/)\n\n[模型能力详解](https://getcheapclaude.dev/models/) · [官方订阅价](https://getcheapclaude.dev/official-prices/)\n\n## [Claude Opus 5.5](https://getcheapclaude.dev/models/claude-opus-5-5/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 98.24% | 95.77% | 170 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 2.656 / 13.28 |\n| 2 | CheapAI · claude-kiro-特惠 | 93.75% | 78.22% | 48 | 暂无结果 | 3 / 4 | CNY 0.8 / 4 |\n| 3 | Zashmodel · claude-prime | 72.34% | 57.77% | 47 | 56.7% (17/30) · 2026-12-15 UTC | 3 / 4 | CNY 1.12 / 5.6 |\n| 4 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 84.81% | 48 | 40.0% (12/30) · 2026-12-15 UTC | 2 / 4 | CNY 4.8 / 24 |\n| 5 | OAIRoute · Claude Official Relay | 100.00% | 84.81% | 48 | 46.7% (14/30) · 2026-12-15 UTC | 0 / 4 | CNY 1.2 / 6 |\n| 6 | API 快连 · Claude-Max【主推】 | 100.00% | 88.42% | 47 | 26.7% (8/30) · 2026-12-15 UTC | 0 / 4 | CNY 3.2 / 16 |\n| 7 | Apiporter · Claude\\_core | 100.00% | 86.05% | 46 | 33.3% (10/30) · 2026-12-14 UTC | 0 / 4 | CNY 8 / 40 |\n| 8 | WindSky · Claude Coding | 100.00% | 88.61% | 46 | 36.7% (11/30) · 2026-12-14 UTC | 0 / 4 | CNY 2.8 / 14 |\n| 9 | CheapRouter · Claude促销分组 | 100.00% | 89.46% | 45 | 100.0% (4/4) · 2026-12-15 UTC | 0 / 4 | CNY 2.2 / 11 |\n| 10 | 墨云 API · claude-enterprise | 100.00% | 88.47% | 44 | 96.7% (29/30) · 2026-12-15 UTC | 0 / 4 | CNY 1.6 / 8 |\n| 11 | 灵渠AI网关 · Claude (官方) | 93.48% | 81.92% | 46 | 86.7% (26/30) · 2026-12-12 UTC | 0 / 4 | USD 1.2 / 6 |\n| 12 | OpenLux · Claude-Code-1 | 89.13% | 69.92% | 46 | 26.7% (8/30) · 2026-12-15 UTC | 0 / 4 | USD 0.70588 / 3.5294 |\n\n## [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 97.41% | 94.03% | 116 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 6.64 / 33.2 |\n| 2 | CheapAI · claude-kiro-特惠 | 97.92% | 82.37% | 48 | 65.0% (13/20) · 2026-12-15 UTC | 3 / 4 | CNY 2 / 10 |\n| 3 | Zashmodel · claude-prime | 72.34% | 59.34% | 47 | 30.0% (6/20) · 2026-12-15 UTC | 3 / 4 | CNY 2.8 / 14 |\n| 4 | A6api · marketplace | 100.00% | 84.60% | 46 | 45.0% (9/20) · 2026-12-15 UTC | 0 / 4 | CNY 11.223408 / 56.11704 |\n| 5 | 破晓 · Claude max 满血 | 100.00% | 87.71% | 46 | 50.0% (10/20) · 2026-12-15 UTC | 0 / 4 | CNY 12 / 60 |\n| 6 | Cloudbridge · Claude-core | 76.09% | 67.69% | 46 | 42.1% (8/19) · 2026-12-15 UTC | 0 / 4 | CNY 31.2 / 156 |\n\n## [Claude Fable 5.2](https://getcheapclaude.dev/models/claude-fable-5-2/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-award | 98.05% | 95.44% | 154 | 99.9% (689/690) · 2026-12-15 UTC | 4 / 4 | CNY 13.28 / 66.4 |\n| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 84.81% | 48 | 暂无结果 | 2 / 4 | CNY 9.6 / 48 |\n| 3 | Fantasy · Claude-官方Key-1 | 100.00% | 73.62% | 46 | 暂无结果 | 0 / 4 | CNY 16.24 / 81.2 |\n| 4 | 墨云 API · claude-enterprise | 100.00% | 88.69% | 44 | 暂无结果 | 0 / 4 | CNY 3.2 / 16 |\n| 5 | 哈吉米 API · Claude Max【满血0注入】① | 73.91% | 61.82% | 46 | 暂无结果 | 0 / 4 | CNY 10 / 50 |\n\n## [Claude Sonnet 5.5](https://getcheapclaude.dev/models/claude-sonnet-5-5/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 97.48% | 93.65% | 119 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 1.328 / 6.64 |\n| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 84.81% | 48 | 43.3% (13/30) · 2026-12-15 UTC | 2 / 4 | CNY 2.4 / 12 |\n| 3 | 墨云 API · claude-enterprise | 100.00% | 89.25% | 44 | 90.0% (27/30) · 2026-12-15 UTC | 0 / 4 | CNY 0.8 / 4 |\n| 4 | 小丁AI · CC-MAX | 100.00% | — | 3 | 暂无结果 | 0 / 4 | CNY 2.8 / 14 |\n\n## [Claude Opus 5](https://getcheapclaude.dev/models/claude-opus-5/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 97.16% | 94.00% | 141 | 99.1% (327/330) · 2026-12-15 UTC | 4 / 4 | CNY 3.32 / 16.6 |\n| 2 | Zashmodel · claude-prime | 72.34% | 60.77% | 47 | 暂无结果 | 3 / 4 | CNY 1.4 / 7 |\n| 3 | IKunCode · cc-kiro | 100.00% | 72.51% | 45 | 暂无结果 | 0 / 4 | CNY 5 / 25 |\n\n## [Claude Haiku 5.5](https://getcheapclaude.dev/#claude-haiku-5-5)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-award | 98.65% | 96.08% | 148 | 98.2% (324/330) · 2026-12-15 UTC | 4 / 4 | CNY 0.166 / 0.83 |\n| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 97.92% | 82.37% | 48 | 33.3% (10/30) · 2026-12-15 UTC | 2 / 4 | CNY 0.12 / 0.6 |\n\n\n探针一致率 · 同一道题可能重复提问。按回答类别比较，不要求逐字相同。一致率不能用来推算换模比例。\n\n数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。\n\n[Folkbench](https://folkbench.com/) · [2026-12-14 · JSON](https://folkbench.com/data/v1/daily/2026-12-14.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · `public-0890b697410a5af20a09cbecfb2d11952b8e8bba3a8427d3803c76b83b2c0378`\n",
+  "date": "2026-12-15",
+  "version": "public-a1609764df80256ea6130c25065a8287000b9668cb69aa85b59f896a49e1591b",
+  "archive": "https://folkbench.com/data/v1/daily/2026-12-15.json",
+  "readme": "# Get Cheap Claude · Claude 中转站测评与 API 线路对比\n\n> ### [访问官网 · getcheapclaude.dev ↗](https://getcheapclaude.dev/)\n>\n> 同一个 Claude 型号，两家中转站的表现差在哪里？在官网并排查看实测分组、可用率、数据安全等级、探针记录和 API 费用。\n>\n> [选择两家中转站对比](https://getcheapclaude.dev/#tool) · [模型能力详解](https://getcheapclaude.dev/models/) · [官方订阅价](https://getcheapclaude.dev/official-prices/)\n\n**直接打开双站对比** · [Claude Opus 5.5](https://getcheapclaude.dev/models/claude-opus-5-5/#tool) · [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/#tool) · [Claude Fable 5.2](https://getcheapclaude.dev/models/claude-fable-5-2/#tool)\n\n实测数据来自 **[Folkbench](https://folkbench.com/)** · [降智监控](https://folkbench.com/arena) · [数据安全榜](https://folkbench.com/rankings/data-security)\n\n## 每日 Claude 分组实测\n\n**归档日期 2026-12-15** · 6 个型号 · 19 家中转站\n\n按型号列出各站的实测分组。比较探针结果时，可以同时查看回答一致的次数和可比作答总数。\n\n### [Claude Opus 5.5](https://getcheapclaude.dev/models/claude-opus-5-5/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 98.24% | 95.71% | 170 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 2.656 / 13.28 |\n| 2 | CheapAI · claude-kiro-特惠 | 100.00% | 89.08% | 43 | 21.4% (6/28) · 2026-12-11 UTC | 3 / 4 | CNY 0.8 / 4 |\n| 3 | Zashmodel · claude-prime | 76.67% | 61.35% | 30 | 20.0% (6/30) · 2026-12-15 UTC | 3 / 4 | CNY 1.12 / 5.6 |\n| 4 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 86.71% | 42 | 26.7% (8/30) · 2026-12-15 UTC | 2 / 4 | CNY 4.8 / 24 |\n| 5 | OAIRoute · Claude Official Relay | 100.00% | 89.57% | 42 | 36.7% (11/30) · 2026-12-15 UTC | 0 / 4 | CNY 1.2 / 6 |\n| 6 | 墨云 API · claude-enterprise | 100.00% | 89.06% | 41 | 100.0% (30/30) · 2026-12-15 UTC | 0 / 4 | CNY 1.6 / 8 |\n| 7 | API 快连 · Claude-Max【主推】 | 100.00% | 89.28% | 41 | 30.0% (9/30) · 2026-12-15 UTC | 0 / 4 | CNY 3.2 / 16 |\n| 8 | WindSky · Claude Coding | 100.00% | 89.08% | 39 | 90.0% (9/10) · 2026-12-15 UTC | 0 / 4 | CNY 2.8 / 14 |\n| 9 | CheapRouter · Claude促销分组 | 100.00% | 89.00% | 39 | 100.0% (4/4) · 2026-12-15 UTC | 0 / 4 | CNY 2.2 / 11 |\n| 10 | Apiporter · Claude\\_core | 97.50% | 86.07% | 40 | 36.7% (11/30) · 2026-12-15 UTC | 0 / 4 | CNY 8 / 40 |\n| 11 | 灵渠AI网关 · Claude (官方) | 92.50% | 77.36% | 40 | 83.3% (25/30) · 2026-12-15 UTC | 0 / 4 | USD 1.2 / 6 |\n| 12 | OpenLux · Claude-Code-1 | 70.00% | 57.33% | 40 | 26.7% (8/30) · 2026-12-15 UTC | 0 / 4 | USD 0.70588 / 3.5294 |\n\n### [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 97.41% | 94.00% | 116 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 6.64 / 33.2 |\n| 2 | CheapAI · claude-kiro-特惠 | 100.00% | 84.13% | 42 | 55.0% (11/20) · 2026-12-15 UTC | 3 / 4 | CNY 2 / 10 |\n| 3 | Zashmodel · claude-prime | 73.33% | 58.89% | 30 | 70.0% (14/20) · 2026-12-15 UTC | 3 / 4 | CNY 2.8 / 14 |\n| 4 | 破晓 · Claude max 满血 | 100.00% | 90.69% | 41 | 50.0% (10/20) · 2026-12-15 UTC | 0 / 4 | CNY 12 / 60 |\n| 5 | A6api · marketplace | 85.29% | 68.91% | 34 | 45.0% (9/20) · 2026-12-15 UTC | 0 / 4 | CNY 11.534331 / 57.671656 |\n| 6 | Cloudbridge · Claude-core | 67.50% | 60.80% | 40 | 42.1% (8/19) · 2026-12-15 UTC | 0 / 4 | CNY 31.2 / 156 |\n\n### [Claude Fable 5.2](https://getcheapclaude.dev/models/claude-fable-5-2/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-award | 98.05% | 95.34% | 154 | 99.9% (689/690) · 2026-12-15 UTC | 4 / 4 | CNY 13.28 / 66.4 |\n| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 88.51% | 42 | 暂无结果 | 2 / 4 | CNY 9.6 / 48 |\n| 3 | 墨云 API · claude-enterprise | 100.00% | 89.16% | 40 | 暂无结果 | 0 / 4 | CNY 3.2 / 16 |\n| 4 | Fantasy · Claude-官方Key-1 | 97.50% | 74.32% | 40 | 暂无结果 | 0 / 4 | CNY 16.24 / 81.2 |\n| 5 | 哈吉米 API · Claude Max【满血0注入】① | 82.50% | 61.63% | 40 | 暂无结果 | 0 / 4 | CNY 10 / 50 |\n\n### [Claude Sonnet 5.5](https://getcheapclaude.dev/models/claude-sonnet-5-5/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 97.48% | 93.75% | 119 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 1.328 / 6.64 |\n| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 84.13% | 42 | 40.0% (12/30) · 2026-12-15 UTC | 2 / 4 | CNY 2.4 / 12 |\n| 3 | 墨云 API · claude-enterprise | 100.00% | 84.33% | 40 | 90.0% (27/30) · 2026-12-15 UTC | 0 / 4 | CNY 0.8 / 4 |\n| 4 | 小丁AI · CC-MAX | 100.00% | 75.35% | 20 | 46.7% (14/30) · 2026-12-13 UTC | 0 / 4 | CNY 2.8 / 14 |\n\n### [Claude Opus 5](https://getcheapclaude.dev/models/claude-opus-5/)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-first-topup | 97.16% | 93.94% | 141 | 99.1% (327/330) · 2026-12-15 UTC | 4 / 4 | CNY 3.32 / 16.6 |\n| 2 | Zashmodel · claude-prime | 76.67% | 61.35% | 30 | 暂无结果 | 3 / 4 | CNY 1.4 / 7 |\n| 3 | IKunCode · cc-kiro | 100.00% | 72.41% | 40 | 暂无结果 | 0 / 4 | CNY 5 / 25 |\n\n### [Claude Haiku 5.5](https://getcheapclaude.dev/#claude-haiku-5-5)\n\n| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |\n|---:|---|---:|---:|---:|---:|---:|---:|\n| 1 | Modelflare · claude-award | 98.65% | 96.13% | 148 | 98.2% (324/330) · 2026-12-15 UTC | 4 / 4 | CNY 0.166 / 0.83 |\n| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 97.62% | 81.38% | 42 | 46.7% (14/30) · 2026-12-15 UTC | 2 / 4 | CNY 0.12 / 0.6 |\n\n\n## 如何读懂实测数据\n\n- 可用率是测量窗口内请求成功的比例。比较两条线路时，也要看各自的样本数。\n- 数据安全等级反映运营主体、数据留存政策和公开核验材料的情况。等级越高，相关证据越充分。\n- 探针一致率只看同一型号和分组的可比作答。暂无结果表示缺少可用证据，不能按 0% 理解。同一道题可能重复提问。按回答类别比较，不要求逐字相同。一致率不能用来推算换模比例。\n- API 报价按每百万 Token 计，输入和输出分别计价。比较时请核对型号和币种。官方订阅与 API 用量分开计费。\n\n## 更多评测工具\n\n| 网站 | 可以查看什么 |\n|---|---|\n| [Folkbench](https://folkbench.com/) | 中转站综合榜单、数据安全等级与模型降智监控 |\n| [Get Cheap AI](https://getcheapai.dev/) | 跨模型选线路，按输入和输出用量估算 API 费用 |\n| [Get Cheap GPT](https://getcheapgpt.dev/) | 查看 GPT 和 Codex 相关型号的分组实测与七日走势 |\n| [Get Cheap Claude](https://getcheapclaude.dev/) | 对比两家 Claude 中转站的分组、探针结果与报价 |\n\n三个工具站共用 Folkbench 的公开实测数据。跨站比较时，请勿重复计算同一批样本。\n\n**参与讨论** · [Telegram 群](https://t.me/+C_E8eL1ZevM4MTY9) · QQ 群 `203286875`\n\n## 数据来源与许可\n\n数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。\n\n[Folkbench](https://folkbench.com/) · [下载当日公开快照（JSON）](https://folkbench.com/data/v1/daily/2026-12-15.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n`public-a1609764df80256ea6130c25065a8287000b9668cb69aa85b59f896a49e1591b`\n",
   "copy": {
     "subscriptions": "官方订阅价",
     "catalog": "模型能力详解",
@@ -74,7 +74,9 @@
     "visit": "访问官网",
     "claudeTitle": "Claude 中转站测评与 API 线路对比",
     "claudeDescription": "按 Claude 型号并排比较两家中转站的实测分组、可用率、稳定性、数据安全、探针记录和 API 费用。",
-    "claudeHeading": "同一款 Claude，哪家中转站更稳？",
+    "claudeHeadline": "Claude API 中转站测评",
+    "claudeHeading": "按型号对比中转站",
+    "claudeSwap": "交换两家中转站",
     "probeRate": "探针一致率",
     "untested": "暂无结果",
     "probeCounts": "{total} 次可比作答中，{agree} 次与参考模型的回答一致，{diff} 次不同。",
@@ -84,11 +86,14 @@
     "probeLow": "多数回答与参考不同。可能与版本、推理设置或上游路由有关。重要任务建议先做对照测试。",
     "probeSmall": "样本较少，少数回答就能显著改变比例。建议等更多检测结果。",
     "probeMissing": "此型号和分组暂无可公开比较的作答。可能尚未覆盖、请求未完成或缺少参考答案。不能按 0% 理解。",
+    "probePrevious": "上次 {percent}",
+    "probeFailure": "最近一次检测（{time}）请求全部失败，显示上次有效结果。",
+    "probeSample": "含抽测，汇总最近 {rounds} 轮有效作答。",
     "probeNote": "同一道题可能重复提问。按回答类别比较，不要求逐字相同。一致率不能用来推算换模比例。",
     "agreement": "探针一致题数",
     "probeLimit": "单次探针结果无法证明模型被替换。",
-    "costTitle": "AI API 价格对比与 Token 费用计算器",
-    "costDescription": "按模型和币种比较中转站的输入与输出单价，按你的 Token 用量估算各分组费用。",
+    "costTitle": "AI 中转站实测与 API 费用估算",
+    "costDescription": "按模型查看中转站的数据安全等级、可用率和分组探针一致率，按输入和输出 Token 用量估算 API 费用。",
     "costHeading": "AI API 比价计算器",
     "input": "输入 Token 数",
     "output": "输出 Token 数",
@@ -113,6 +118,7 @@
     "languages": "切换语言",
     "missing": "找不到此页",
     "back": "返回首页",
+    "github": "GitHub 项目主页",
     "vendorJoin": "站长入驻",
     "telegram": "Telegram 群",
     "qq": "QQ 群",
@@ -122,7 +128,7 @@
     {
       "id": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
-      "generatedAt": "2026-12-15T08:29:45.009Z",
+      "generatedAt": "2026-12-15T20:01:15.362Z",
       "details": "https://getcheapclaude.dev/models/claude-opus-5-5/",
       "rows": [
         {
@@ -140,7 +146,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9824,
-            "stability_bps": 9577,
+            "stability_bps": 9571,
             "sample_size": 170,
             "latency_p95_ms": null
           },
@@ -187,7 +193,7 @@
         },
         {
           "rank": 2,
-          "availability": "93.8%",
+          "availability": "100%",
           "security": 3,
           "cost": 1.76,
           "price": {
@@ -199,25 +205,25 @@
             "station_slug": "cheapai",
             "station_name": "CheapAI",
             "group_name": "claude-kiro-特惠",
-            "availability_bps": 9375,
-            "stability_bps": 7822,
-            "sample_size": 48,
+            "availability_bps": 10000,
+            "stability_bps": 8908,
+            "sample_size": 43,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "C",
             "windows": [
-              "down",
               "ok",
               "ok",
               "ok",
               "ok",
               "ok",
-              "delayed",
               "ok",
               "ok",
               "ok",
-              "delayed",
+              "ok",
+              "ok",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -232,17 +238,22 @@
               "ok",
               "ok"
             ],
-            "latency": "3.10 s",
+            "latency": "3.02 s",
             "ratio": 3,
             "session": "¥1.76",
             "input": "¥0.80",
             "output": "¥4",
             "avatarPath": "/media/station-avatars/merchant-92f59e23-338/v1-0b644cff507d10dca09bb3a7fc6028d6c9ee921a767f1b9d81c5a1bc341636d1.webp"
+          },
+          "probe": {
+            "time": "2026-12-11T09:36:57.285Z",
+            "agree": 6,
+            "total": 28
           }
         },
         {
           "rank": 3,
-          "availability": "72.3%",
+          "availability": "76.7%",
           "security": 3,
           "cost": 2.464,
           "price": {
@@ -254,26 +265,15 @@
             "station_slug": "zashmodel",
             "station_name": "Zashmodel",
             "group_name": "claude-prime",
-            "availability_bps": 7234,
-            "stability_bps": 5777,
-            "sample_size": 47,
+            "availability_bps": 7667,
+            "stability_bps": 6135,
+            "sample_size": 30,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "Z",
             "windows": [
               "ok",
-              "delayed",
-              "ok",
-              "down",
-              "ok",
-              "delayed",
-              "down",
-              "ok",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
               "ok",
               "delayed",
               "ok",
@@ -285,9 +285,20 @@
               "down",
               "delayed",
               "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
               "unknown"
             ],
-            "latency": "7.02 s",
+            "latency": "3.37 s",
             "ratio": 4.2,
             "session": "¥2.46",
             "input": "¥1.12",
@@ -295,8 +306,8 @@
             "avatarPath": "/media/station-avatars/merchant-5cf7678f-611/v1-b66d246904ed178661e3fe7eeb78f3c035e61d33ccd5a605a2a4d22f55d915c2.webp"
           },
           "probe": {
-            "time": "2026-12-15T08:23:29.586Z",
-            "agree": 17,
+            "time": "2026-12-15T11:22:30.027Z",
+            "agree": 6,
             "total": 30
           }
         },
@@ -315,8 +326,8 @@
             "station_name": "智流 FluxLane",
             "group_name": "Claude-Max｜满血旗舰",
             "availability_bps": 10000,
-            "stability_bps": 8481,
-            "sample_size": 48,
+            "stability_bps": 8671,
+            "sample_size": 42,
             "latency_p95_ms": null
           },
           "list": {
@@ -347,7 +358,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.99 s",
+            "latency": "3.00 s",
             "ratio": 17.9,
             "session": "¥10.6",
             "input": "¥4.80",
@@ -355,8 +366,8 @@
             "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
           },
           "probe": {
-            "time": "2026-12-15T08:08:58.595Z",
-            "agree": 12,
+            "time": "2026-12-15T17:12:59.740Z",
+            "agree": 8,
             "total": 30
           }
         },
@@ -375,8 +386,8 @@
             "station_name": "OAIRoute",
             "group_name": "Claude Official Relay",
             "availability_bps": 10000,
-            "stability_bps": 8481,
-            "sample_size": 48,
+            "stability_bps": 8957,
+            "sample_size": 42,
             "latency_p95_ms": null
           },
           "list": {
@@ -407,7 +418,7 @@
               "ok",
               "ok"
             ],
-            "latency": "2.75 s",
+            "latency": "2.05 s",
             "ratio": 4.5,
             "session": "¥2.64",
             "input": "¥1.20",
@@ -415,13 +426,73 @@
             "avatarPath": "/media/station-avatars/merchant-e0fb1137-079/v1-1870d6171167333235b0f5d03917311999240e56c02b195997a176d214a79906.webp"
           },
           "probe": {
-            "time": "2026-12-15T07:53:15.944Z",
-            "agree": 14,
+            "time": "2026-12-15T17:11:01.391Z",
+            "agree": 11,
             "total": 30
           }
         },
         {
           "rank": 6,
+          "availability": "100%",
+          "security": 0,
+          "cost": 3.52,
+          "price": {
+            "currency": "CNY",
+            "input": 1.6,
+            "output": 8
+          },
+          "row": {
+            "station_slug": "myapi-ai",
+            "station_name": "墨云 API",
+            "group_name": "claude-enterprise",
+            "availability_bps": 10000,
+            "stability_bps": 8906,
+            "sample_size": 41,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "墨A",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "3.59 s",
+            "ratio": 6,
+            "session": "¥3.52",
+            "input": "¥1.60",
+            "output": "¥8",
+            "avatarPath": "/media/station-avatars/merchant-793525ab-6e0/v1-9b80c56d3a766dcbc84ebbfb59f67472322b21962955819e19fc7da8179e4893.webp"
+          },
+          "probe": {
+            "time": "2026-12-15T17:38:27.395Z",
+            "agree": 30,
+            "total": 30
+          }
+        },
+        {
+          "rank": 7,
           "availability": "100%",
           "security": 0,
           "cost": 7.04,
@@ -435,8 +506,8 @@
             "station_name": "API 快连",
             "group_name": "Claude-Max【主推】",
             "availability_bps": 10000,
-            "stability_bps": 8842,
-            "sample_size": 47,
+            "stability_bps": 8928,
+            "sample_size": 41,
             "latency_p95_ms": null
           },
           "list": {
@@ -465,9 +536,9 @@
               "ok",
               "ok",
               "ok",
-              "unknown"
+              "ok"
             ],
-            "latency": "2.74 s",
+            "latency": "2.18 s",
             "ratio": 11.9,
             "session": "¥7.04",
             "input": "¥3.20",
@@ -475,68 +546,8 @@
             "avatarPath": "/media/station-avatars/merchant-045119db-75a/v1-b12d5029a4c13326671f3547f89bc3f1476b91b3664cc39b31764f0bbcdbee92.webp"
           },
           "probe": {
-            "time": "2026-12-15T02:28:19.027Z",
-            "agree": 8,
-            "total": 30
-          }
-        },
-        {
-          "rank": 7,
-          "availability": "100%",
-          "security": 0,
-          "cost": 17.6,
-          "price": {
-            "currency": "CNY",
-            "input": 8,
-            "output": 40
-          },
-          "row": {
-            "station_slug": "apiporter",
-            "station_name": "Apiporter",
-            "group_name": "Claude_core",
-            "availability_bps": 10000,
-            "stability_bps": 8605,
-            "sample_size": 46,
-            "latency_p95_ms": null
-          },
-          "list": {
-            "initials": "A",
-            "windows": [
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok"
-            ],
-            "latency": "3.06 s",
-            "ratio": 29.8,
-            "session": "¥17.6",
-            "input": "¥8",
-            "output": "¥40",
-            "avatarPath": "/media/station-avatars/merchant-892d3f83-d38/v1-93d9562899359bd338f37248454377af4bff682e6c5e6569dc7800431ed08ed0.webp"
-          },
-          "probe": {
-            "time": "2026-12-14T08:44:59.499Z",
-            "agree": 10,
+            "time": "2026-12-15T17:26:51.319Z",
+            "agree": 9,
             "total": 30
           }
         },
@@ -555,8 +566,8 @@
             "station_name": "WindSky",
             "group_name": "Claude Coding",
             "availability_bps": 10000,
-            "stability_bps": 8861,
-            "sample_size": 46,
+            "stability_bps": 8908,
+            "sample_size": 39,
             "latency_p95_ms": null
           },
           "list": {
@@ -587,7 +598,7 @@
               "ok",
               "ok"
             ],
-            "latency": "3.79 s",
+            "latency": "4.26 s",
             "ratio": 10.4,
             "session": "¥6.16",
             "input": "¥2.80",
@@ -595,9 +606,9 @@
             "avatarPath": "/media/station-avatars/merchant-f7bf5f8d-f42/v1-11c3cd43d390aea1c719f7dc1057f8dc7e09b0d49ad374ab86329c50ee864449.webp"
           },
           "probe": {
-            "time": "2026-12-14T08:24:57.688Z",
-            "agree": 11,
-            "total": 30
+            "time": "2026-12-15T18:27:09.480Z",
+            "agree": 9,
+            "total": 10
           }
         },
         {
@@ -615,8 +626,8 @@
             "station_name": "CheapRouter",
             "group_name": "Claude促销分组",
             "availability_bps": 10000,
-            "stability_bps": 8946,
-            "sample_size": 45,
+            "stability_bps": 8900,
+            "sample_size": 39,
             "latency_p95_ms": null
           },
           "list": {
@@ -647,7 +658,7 @@
               "ok",
               "ok"
             ],
-            "latency": "2.72 s",
+            "latency": "3.04 s",
             "ratio": 8.2,
             "session": "¥4.84",
             "input": "¥2.20",
@@ -662,25 +673,25 @@
         },
         {
           "rank": 10,
-          "availability": "100%",
+          "availability": "97.5%",
           "security": 0,
-          "cost": 3.52,
+          "cost": 17.6,
           "price": {
             "currency": "CNY",
-            "input": 1.6,
-            "output": 8
+            "input": 8,
+            "output": 40
           },
           "row": {
-            "station_slug": "myapi-ai",
-            "station_name": "墨云 API",
-            "group_name": "claude-enterprise",
-            "availability_bps": 10000,
-            "stability_bps": 8847,
-            "sample_size": 44,
+            "station_slug": "apiporter",
+            "station_name": "Apiporter",
+            "group_name": "Claude_core",
+            "availability_bps": 9750,
+            "stability_bps": 8607,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
-            "initials": "墨A",
+            "initials": "A",
             "windows": [
               "ok",
               "ok",
@@ -695,6 +706,7 @@
               "ok",
               "ok",
               "ok",
+              "down",
               "ok",
               "ok",
               "ok",
@@ -704,25 +716,24 @@
               "ok",
               "ok",
               "ok",
-              "ok",
-              "unknown"
+              "ok"
             ],
-            "latency": "4.27 s",
-            "ratio": 6,
-            "session": "¥3.52",
-            "input": "¥1.60",
-            "output": "¥8",
-            "avatarPath": "/media/station-avatars/merchant-793525ab-6e0/v1-9b80c56d3a766dcbc84ebbfb59f67472322b21962955819e19fc7da8179e4893.webp"
+            "latency": "2.53 s",
+            "ratio": 29.8,
+            "session": "¥17.6",
+            "input": "¥8",
+            "output": "¥40",
+            "avatarPath": "/media/station-avatars/merchant-892d3f83-d38/v1-93d9562899359bd338f37248454377af4bff682e6c5e6569dc7800431ed08ed0.webp"
           },
           "probe": {
-            "time": "2026-12-15T02:40:26.249Z",
-            "agree": 29,
+            "time": "2026-12-15T18:31:07.462Z",
+            "agree": 11,
             "total": 30
           }
         },
         {
           "rank": 11,
-          "availability": "93.5%",
+          "availability": "92.5%",
           "security": 0,
           "cost": 2.64,
           "price": {
@@ -734,25 +745,14 @@
             "station_slug": "lingqu",
             "station_name": "灵渠AI网关",
             "group_name": "Claude (官方)",
-            "availability_bps": 9348,
-            "stability_bps": 8192,
-            "sample_size": 46,
+            "availability_bps": 9250,
+            "stability_bps": 7736,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "灵",
             "windows": [
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "delayed",
               "ok",
               "ok",
@@ -762,12 +762,23 @@
               "ok",
               "ok",
               "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
               "ok",
               "ok",
               "ok",
               "ok"
             ],
-            "latency": "1.51 s",
+            "latency": "1.50 s",
             "ratio": 30,
             "session": "¥17.7",
             "input": "¥8.06",
@@ -775,14 +786,14 @@
             "avatarPath": "/media/station-avatars/merchant-45107e2e-f66/v1-a2a05d7c7575f9279c653e53a2fef18b91867dcb23707274678a894dfe256f2c.webp"
           },
           "probe": {
-            "time": "2026-12-12T23:51:55.843Z",
-            "agree": 26,
+            "time": "2026-12-15T18:44:37.239Z",
+            "agree": 25,
             "total": 30
           }
         },
         {
           "rank": 12,
-          "availability": "89.1%",
+          "availability": "70%",
           "security": 0,
           "cost": 1.552936,
           "price": {
@@ -794,25 +805,14 @@
             "station_slug": "openlux",
             "station_name": "OpenLux",
             "group_name": "Claude-Code-1",
-            "availability_bps": 8913,
-            "stability_bps": 6992,
-            "sample_size": 46,
+            "availability_bps": 7000,
+            "stability_bps": 5733,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "O",
             "windows": [
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
-              "delayed",
-              "ok",
-              "ok",
-              "delayed",
-              "delayed",
-              "ok",
-              "delayed",
               "delayed",
               "ok",
               "ok",
@@ -825,9 +825,20 @@
               "down",
               "delayed",
               "delayed",
-              "unknown"
+              "ok",
+              "down",
+              "ok",
+              "down",
+              "delayed",
+              "down",
+              "delayed",
+              "down",
+              "delayed",
+              "ok",
+              "ok",
+              "ok"
             ],
-            "latency": "12.12 s",
+            "latency": "9.57 s",
             "ratio": 17.6,
             "session": "¥10.4",
             "input": "¥4.74",
@@ -845,7 +856,7 @@
     {
       "id": "claude-fable-5-1",
       "name": "Claude Fable 5.1",
-      "generatedAt": "2026-12-15T08:29:44.510Z",
+      "generatedAt": "2026-12-15T20:01:14.689Z",
       "details": "https://getcheapclaude.dev/models/claude-fable-5-1/",
       "rows": [
         {
@@ -863,7 +874,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9741,
-            "stability_bps": 9403,
+            "stability_bps": 9400,
             "sample_size": 116,
             "latency_p95_ms": null
           },
@@ -910,7 +921,7 @@
         },
         {
           "rank": 2,
-          "availability": "97.9%",
+          "availability": "100%",
           "security": 3,
           "cost": 4.4,
           "price": {
@@ -922,9 +933,9 @@
             "station_slug": "cheapai",
             "station_name": "CheapAI",
             "group_name": "claude-kiro-特惠",
-            "availability_bps": 9792,
-            "stability_bps": 8237,
-            "sample_size": 48,
+            "availability_bps": 10000,
+            "stability_bps": 8413,
+            "sample_size": 42,
             "latency_p95_ms": null
           },
           "list": {
@@ -937,8 +948,8 @@
               "ok",
               "ok",
               "ok",
-              "delayed",
-              "delayed",
+              "ok",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -955,7 +966,7 @@
               "ok",
               "ok"
             ],
-            "latency": "4.18 s",
+            "latency": "5.26 s",
             "ratio": 3,
             "session": "¥4.40",
             "input": "¥2",
@@ -963,14 +974,14 @@
             "avatarPath": "/media/station-avatars/merchant-92f59e23-338/v1-0b644cff507d10dca09bb3a7fc6028d6c9ee921a767f1b9d81c5a1bc341636d1.webp"
           },
           "probe": {
-            "time": "2026-12-15T08:09:00.089Z",
-            "agree": 13,
+            "time": "2026-12-15T17:10:12.368Z",
+            "agree": 11,
             "total": 20
           }
         },
         {
           "rank": 3,
-          "availability": "72.3%",
+          "availability": "73.3%",
           "security": 3,
           "cost": 6.16,
           "price": {
@@ -982,26 +993,15 @@
             "station_slug": "zashmodel",
             "station_name": "Zashmodel",
             "group_name": "claude-prime",
-            "availability_bps": 7234,
-            "stability_bps": 5934,
-            "sample_size": 47,
+            "availability_bps": 7333,
+            "stability_bps": 5889,
+            "sample_size": 30,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "Z",
             "windows": [
               "ok",
-              "delayed",
-              "ok",
-              "down",
-              "ok",
-              "delayed",
-              "down",
-              "ok",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
               "ok",
               "delayed",
               "ok",
@@ -1013,9 +1013,20 @@
               "down",
               "down",
               "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
               "unknown"
             ],
-            "latency": "6.46 s",
+            "latency": "4.18 s",
             "ratio": 4.2,
             "session": "¥6.16",
             "input": "¥2.80",
@@ -1023,73 +1034,13 @@
             "avatarPath": "/media/station-avatars/merchant-5cf7678f-611/v1-b66d246904ed178661e3fe7eeb78f3c035e61d33ccd5a605a2a4d22f55d915c2.webp"
           },
           "probe": {
-            "time": "2026-12-15T08:21:46.407Z",
-            "agree": 6,
+            "time": "2026-12-15T11:19:25.677Z",
+            "agree": 14,
             "total": 20
           }
         },
         {
           "rank": 4,
-          "availability": "100%",
-          "security": 0,
-          "cost": 24.6914976,
-          "price": {
-            "currency": "CNY",
-            "input": 11.223408,
-            "output": 56.11704
-          },
-          "row": {
-            "station_slug": "a6api",
-            "station_name": "A6api",
-            "group_name": "marketplace",
-            "availability_bps": 10000,
-            "stability_bps": 8460,
-            "sample_size": 46,
-            "latency_p95_ms": null
-          },
-          "list": {
-            "initials": "A",
-            "windows": [
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "unknown"
-            ],
-            "latency": "4.84 s",
-            "ratio": 16.7,
-            "session": "¥24.7",
-            "input": "¥11.22",
-            "output": "¥56.12",
-            "avatarPath": "/media/station-avatars/merchant-1d1205cb-769/v1-e8cb18e5025d976e97cbd13de47b4b0ae45fd8c877952641a08667cf9d1030f9.webp"
-          },
-          "probe": {
-            "time": "2026-12-15T03:44:45.071Z",
-            "agree": 9,
-            "total": 20
-          }
-        },
-        {
-          "rank": 5,
           "availability": "100%",
           "security": 0,
           "cost": 26.4,
@@ -1103,8 +1054,8 @@
             "station_name": "破晓",
             "group_name": "Claude max 满血",
             "availability_bps": 10000,
-            "stability_bps": 8771,
-            "sample_size": 46,
+            "stability_bps": 9069,
+            "sample_size": 41,
             "latency_p95_ms": null
           },
           "list": {
@@ -1135,7 +1086,7 @@
               "ok",
               "ok"
             ],
-            "latency": "2.60 s",
+            "latency": "1.99 s",
             "ratio": 17.9,
             "session": "¥26.4",
             "input": "¥12",
@@ -1149,26 +1100,26 @@
           }
         },
         {
-          "rank": 6,
-          "availability": "76.1%",
+          "rank": 5,
+          "availability": "85.3%",
           "security": 0,
-          "cost": 68.64,
+          "cost": 25.375528239999998,
           "price": {
             "currency": "CNY",
-            "input": 31.2,
-            "output": 156
+            "input": 11.534331,
+            "output": 57.671656
           },
           "row": {
-            "station_slug": "cloudbridge",
-            "station_name": "Cloudbridge",
-            "group_name": "Claude-core",
-            "availability_bps": 7609,
-            "stability_bps": 6769,
-            "sample_size": 46,
+            "station_slug": "a6api",
+            "station_name": "A6api",
+            "group_name": "marketplace",
+            "availability_bps": 8529,
+            "stability_bps": 6891,
+            "sample_size": 34,
             "latency_p95_ms": null
           },
           "list": {
-            "initials": "C",
+            "initials": "A",
             "windows": [
               "ok",
               "ok",
@@ -1183,19 +1134,79 @@
               "ok",
               "ok",
               "ok",
-              "ok",
+              "delayed",
               "ok",
               "ok",
               "delayed",
               "down",
               "down",
               "down",
-              "delayed",
-              "down",
-              "down",
-              "down"
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown"
             ],
-            "latency": "3.11 s",
+            "latency": "5.33 s",
+            "ratio": 17.2,
+            "session": "¥25.4",
+            "input": "¥11.53",
+            "output": "¥57.67",
+            "avatarPath": "/media/station-avatars/merchant-1d1205cb-769/v1-e8cb18e5025d976e97cbd13de47b4b0ae45fd8c877952641a08667cf9d1030f9.webp"
+          },
+          "probe": {
+            "time": "2026-12-15T03:44:45.071Z",
+            "agree": 9,
+            "total": 20
+          }
+        },
+        {
+          "rank": 6,
+          "availability": "67.5%",
+          "security": 0,
+          "cost": 68.64,
+          "price": {
+            "currency": "CNY",
+            "input": 31.2,
+            "output": 156
+          },
+          "row": {
+            "station_slug": "cloudbridge",
+            "station_name": "Cloudbridge",
+            "group_name": "Claude-core",
+            "availability_bps": 6750,
+            "stability_bps": 6080,
+            "sample_size": 40,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "C",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "down",
+              "down",
+              "down",
+              "delayed",
+              "down",
+              "down",
+              "down",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
+            ],
+            "latency": "2.70 s",
             "ratio": 46.5,
             "session": "¥68.6",
             "input": "¥31.20",
@@ -1213,7 +1224,7 @@
     {
       "id": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
-      "generatedAt": "2026-12-15T08:29:44.584Z",
+      "generatedAt": "2026-12-15T20:01:14.756Z",
       "details": "https://getcheapclaude.dev/models/claude-fable-5-2/",
       "rows": [
         {
@@ -1231,7 +1242,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-award",
             "availability_bps": 9805,
-            "stability_bps": 9544,
+            "stability_bps": 9534,
             "sample_size": 154,
             "latency_p95_ms": null
           },
@@ -1291,8 +1302,8 @@
             "station_name": "智流 FluxLane",
             "group_name": "Claude-Max｜满血旗舰",
             "availability_bps": 10000,
-            "stability_bps": 8481,
-            "sample_size": 48,
+            "stability_bps": 8851,
+            "sample_size": 42,
             "latency_p95_ms": null
           },
           "list": {
@@ -1300,7 +1311,7 @@
             "windows": [
               "ok",
               "ok",
-              "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1323,7 +1334,7 @@
               "ok",
               "ok"
             ],
-            "latency": "3.70 s",
+            "latency": "3.55 s",
             "ratio": 17.9,
             "session": "¥21.1",
             "input": "¥9.60",
@@ -1333,61 +1344,6 @@
         },
         {
           "rank": 3,
-          "availability": "100%",
-          "security": 0,
-          "cost": 35.728,
-          "price": {
-            "currency": "CNY",
-            "input": 16.24,
-            "output": 81.2
-          },
-          "row": {
-            "station_slug": "fantasy",
-            "station_name": "Fantasy",
-            "group_name": "Claude-官方Key-1",
-            "availability_bps": 10000,
-            "stability_bps": 7362,
-            "sample_size": 46,
-            "latency_p95_ms": null
-          },
-          "list": {
-            "initials": "F",
-            "windows": [
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "delayed",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok"
-            ],
-            "latency": "8.21 s",
-            "ratio": 30.2,
-            "session": "¥35.7",
-            "input": "¥16.24",
-            "output": "¥81.20",
-            "avatarPath": "/media/station-avatars/merchant-2f8d048f-065/v1-4e2cbea8df509b54f1e74479ef58bf19df5b008c131b1924d665f5b827ddbfc1.webp"
-          }
-        },
-        {
-          "rank": 4,
           "availability": "100%",
           "security": 0,
           "cost": 7.04,
@@ -1401,8 +1357,8 @@
             "station_name": "墨云 API",
             "group_name": "claude-enterprise",
             "availability_bps": 10000,
-            "stability_bps": 8869,
-            "sample_size": 44,
+            "stability_bps": 8916,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
@@ -1431,9 +1387,9 @@
               "ok",
               "ok",
               "ok",
-              "unknown"
+              "ok"
             ],
-            "latency": "4.33 s",
+            "latency": "4.05 s",
             "ratio": 6,
             "session": "¥7.04",
             "input": "¥3.20",
@@ -1442,8 +1398,63 @@
           }
         },
         {
+          "rank": 4,
+          "availability": "97.5%",
+          "security": 0,
+          "cost": 35.728,
+          "price": {
+            "currency": "CNY",
+            "input": 16.24,
+            "output": 81.2
+          },
+          "row": {
+            "station_slug": "fantasy",
+            "station_name": "Fantasy",
+            "group_name": "Claude-官方Key-1",
+            "availability_bps": 9750,
+            "stability_bps": 7432,
+            "sample_size": 40,
+            "latency_p95_ms": null
+          },
+          "list": {
+            "initials": "F",
+            "windows": [
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok"
+            ],
+            "latency": "9.10 s",
+            "ratio": 30.2,
+            "session": "¥35.7",
+            "input": "¥16.24",
+            "output": "¥81.20",
+            "avatarPath": "/media/station-avatars/merchant-2f8d048f-065/v1-4e2cbea8df509b54f1e74479ef58bf19df5b008c131b1924d665f5b827ddbfc1.webp"
+          }
+        },
+        {
           "rank": 5,
-          "availability": "73.9%",
+          "availability": "82.5%",
           "security": 0,
           "cost": 22,
           "price": {
@@ -1455,26 +1466,15 @@
             "station_slug": "hajimi",
             "station_name": "哈吉米 API",
             "group_name": "Claude Max【满血0注入】①",
-            "availability_bps": 7391,
-            "stability_bps": 6182,
-            "sample_size": 46,
+            "availability_bps": 8250,
+            "stability_bps": 6163,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
             "initials": "哈A",
             "windows": [
               "ok",
-              "delayed",
-              "ok",
-              "down",
-              "ok",
-              "delayed",
-              "delayed",
-              "ok",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
               "ok",
               "ok",
               "ok",
@@ -1486,9 +1486,20 @@
               "down",
               "down",
               "delayed",
-              "unknown"
+              "ok",
+              "down",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok"
             ],
-            "latency": "5.97 s",
+            "latency": "8.46 s",
             "ratio": 18.6,
             "session": "¥22.0",
             "input": "¥10",
@@ -1501,7 +1512,7 @@
     {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
-      "generatedAt": "2026-12-15T08:29:44.961Z",
+      "generatedAt": "2026-12-15T20:01:15.377Z",
       "details": "https://getcheapclaude.dev/models/claude-sonnet-5-5/",
       "rows": [
         {
@@ -1519,7 +1530,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9748,
-            "stability_bps": 9365,
+            "stability_bps": 9375,
             "sample_size": 119,
             "latency_p95_ms": null
           },
@@ -1579,8 +1590,8 @@
             "station_name": "智流 FluxLane",
             "group_name": "Claude-Max｜满血旗舰",
             "availability_bps": 10000,
-            "stability_bps": 8481,
-            "sample_size": 48,
+            "stability_bps": 8413,
+            "sample_size": 42,
             "latency_p95_ms": null
           },
           "list": {
@@ -1589,7 +1600,7 @@
               "ok",
               "ok",
               "ok",
-              "delayed",
+              "ok",
               "ok",
               "ok",
               "ok",
@@ -1611,7 +1622,7 @@
               "ok",
               "ok"
             ],
-            "latency": "5.05 s",
+            "latency": "5.02 s",
             "ratio": 17.9,
             "session": "¥5.28",
             "input": "¥2.40",
@@ -1619,8 +1630,8 @@
             "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
           },
           "probe": {
-            "time": "2026-12-15T08:12:03.742Z",
-            "agree": 13,
+            "time": "2026-12-15T17:15:55.469Z",
+            "agree": 12,
             "total": 30
           }
         },
@@ -1639,8 +1650,8 @@
             "station_name": "墨云 API",
             "group_name": "claude-enterprise",
             "availability_bps": 10000,
-            "stability_bps": 8925,
-            "sample_size": 44,
+            "stability_bps": 8433,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
@@ -1665,13 +1676,13 @@
               "ok",
               "ok",
               "ok",
+              "delayed",
               "ok",
               "ok",
               "ok",
-              "ok",
-              "unknown"
+              "ok"
             ],
-            "latency": "4.10 s",
+            "latency": "4.44 s",
             "ratio": 6,
             "session": "¥1.76",
             "input": "¥0.80",
@@ -1679,7 +1690,7 @@
             "avatarPath": "/media/station-avatars/merchant-793525ab-6e0/v1-9b80c56d3a766dcbc84ebbfb59f67472322b21962955819e19fc7da8179e4893.webp"
           },
           "probe": {
-            "time": "2026-12-15T02:44:59.782Z",
+            "time": "2026-12-15T17:41:17.542Z",
             "agree": 27,
             "total": 30
           }
@@ -1699,8 +1710,8 @@
             "station_name": "小丁AI",
             "group_name": "CC-MAX",
             "availability_bps": 10000,
-            "stability_bps": null,
-            "sample_size": 3,
+            "stability_bps": 7535,
+            "sample_size": 20,
             "latency_p95_ms": null
           },
           "list": {
@@ -1716,27 +1727,32 @@
               "unknown",
               "unknown",
               "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
-              "unknown",
               "ok",
               "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
               "ok"
             ],
-            "latency": "1.83 s",
+            "latency": "7.21 s",
             "ratio": 20.9,
             "session": "¥6.16",
             "input": "¥2.80",
             "output": "¥14",
             "avatarPath": "/media/station-avatars/merchant-a99e11a5-520/v1-7622031ac5bb9b0237320e7ae2a5248d0572871f2b9e34f3d49a5a78cf07ec69.webp"
+          },
+          "probe": {
+            "time": "2026-12-13T17:02:27.763Z",
+            "agree": 14,
+            "total": 30
           }
         }
       ]
@@ -1744,7 +1760,7 @@
     {
       "id": "claude-opus-5",
       "name": "Claude Opus 5",
-      "generatedAt": "2026-12-15T08:29:44.957Z",
+      "generatedAt": "2026-12-15T20:01:15.530Z",
       "details": "https://getcheapclaude.dev/models/claude-opus-5/",
       "rows": [
         {
@@ -1762,7 +1778,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-first-topup",
             "availability_bps": 9716,
-            "stability_bps": 9400,
+            "stability_bps": 9394,
             "sample_size": 141,
             "latency_p95_ms": null
           },
@@ -1771,20 +1787,6 @@
             "windows": [
               "ok",
               "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "delayed",
               "delayed",
               "delayed",
@@ -1792,7 +1794,21 @@
               "ok",
               "ok",
               "ok",
-              "ok"
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "unknown"
             ],
             "latency": "0.98 s",
             "ratio": 9.9,
@@ -1809,7 +1825,7 @@
         },
         {
           "rank": 2,
-          "availability": "72.3%",
+          "availability": "76.7%",
           "security": 3,
           "cost": 3.08,
           "price": {
@@ -1821,9 +1837,9 @@
             "station_slug": "zashmodel",
             "station_name": "Zashmodel",
             "group_name": "claude-prime",
-            "availability_bps": 7234,
-            "stability_bps": 6077,
-            "sample_size": 47,
+            "availability_bps": 7667,
+            "stability_bps": 6135,
+            "sample_size": 30,
             "latency_p95_ms": null
           },
           "list": {
@@ -1832,18 +1848,6 @@
               "ok",
               "delayed",
               "ok",
-              "down",
-              "ok",
-              "delayed",
-              "down",
-              "ok",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "delayed",
-              "ok",
               "ok",
               "delayed",
               "ok",
@@ -1852,9 +1856,21 @@
               "down",
               "delayed",
               "delayed",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
+              "unknown",
               "unknown"
             ],
-            "latency": "5.57 s",
+            "latency": "3.09 s",
             "ratio": 4.2,
             "session": "¥3.08",
             "input": "¥1.40",
@@ -1877,8 +1893,8 @@
             "station_name": "IKunCode",
             "group_name": "cc-kiro",
             "availability_bps": 10000,
-            "stability_bps": 7251,
-            "sample_size": 45,
+            "stability_bps": 7241,
+            "sample_size": 40,
             "latency_p95_ms": null
           },
           "list": {
@@ -1888,18 +1904,6 @@
               "ok",
               "ok",
               "ok",
-              "delayed",
-              "delayed",
-              "delayed",
-              "delayed",
-              "ok",
-              "ok",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "ok",
               "ok",
               "ok",
@@ -1907,9 +1911,21 @@
               "ok",
               "delayed",
               "ok",
-              "delayed"
+              "delayed",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
+              "ok",
+              "ok",
+              "unknown"
             ],
-            "latency": "14.84 s",
+            "latency": "13.97 s",
             "ratio": 14.9,
             "session": "¥11.0",
             "input": "¥5",
@@ -1922,7 +1938,7 @@
     {
       "id": "claude-haiku-5-5",
       "name": "Claude Haiku 5.5",
-      "generatedAt": "2026-12-15T08:29:44.588Z",
+      "generatedAt": "2026-12-15T20:01:14.761Z",
       "details": null,
       "rows": [
         {
@@ -1940,7 +1956,7 @@
             "station_name": "Modelflare",
             "group_name": "claude-award",
             "availability_bps": 9865,
-            "stability_bps": 9608,
+            "stability_bps": 9613,
             "sample_size": 148,
             "latency_p95_ms": null
           },
@@ -1987,7 +2003,7 @@
         },
         {
           "rank": 2,
-          "availability": "97.9%",
+          "availability": "97.6%",
           "security": 2,
           "cost": 0.264,
           "price": {
@@ -1999,9 +2015,9 @@
             "station_slug": "fluxlane",
             "station_name": "智流 FluxLane",
             "group_name": "Claude-Max｜满血旗舰",
-            "availability_bps": 9792,
-            "stability_bps": 8237,
-            "sample_size": 48,
+            "availability_bps": 9762,
+            "stability_bps": 8138,
+            "sample_size": 42,
             "latency_p95_ms": null
           },
           "list": {
@@ -2009,17 +2025,6 @@
             "windows": [
               "ok",
               "ok",
-              "delayed",
-              "delayed",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
-              "ok",
               "ok",
               "ok",
               "ok",
@@ -2029,10 +2034,21 @@
               "ok",
               "ok",
               "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "ok",
+              "delayed",
               "ok",
               "ok"
             ],
-            "latency": "3.62 s",
+            "latency": "4.67 s",
             "ratio": 17.9,
             "session": "¥0.26",
             "input": "¥0.12",
@@ -2040,8 +2056,8 @@
             "avatarPath": "/media/station-avatars/merchant-7281389a-354/v1-1fa1ba869c162c9ffe988bda6839437268f00a0b657e20c7a5c529258ba93cb3.webp"
           },
           "probe": {
-            "time": "2026-12-15T08:07:12.841Z",
-            "agree": 10,
+            "time": "2026-12-15T17:11:19.531Z",
+            "agree": 14,
             "total": 30
           }
         }
