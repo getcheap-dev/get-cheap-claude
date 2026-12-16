@@ -6,13 +6,13 @@
 >
 > [选择两家中转站对比](https://getcheapclaude.dev/#tool) · [模型能力详解](https://getcheapclaude.dev/models/) · [官方订阅价](https://getcheapclaude.dev/official-prices/)
 
-**直接打开双站对比** · [Claude Opus 5.5](https://getcheapclaude.dev/models/claude-opus-5-5/#tool) · [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/#tool) · [Claude Fable 5.2](https://getcheapclaude.dev/models/claude-fable-5-2/#tool)
+**直接打开双站对比** · [Claude Opus 5.5](https://getcheapclaude.dev/models/claude-opus-5-5/#tool) · [Claude Fable 5.2](https://getcheapclaude.dev/models/claude-fable-5-2/#tool) · [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/#tool)
 
 实测数据来自 **[Folkbench](https://folkbench.com/)** · [降智监控](https://folkbench.com/arena) · [数据安全榜](https://folkbench.com/rankings/data-security)
 
 ## 每日 Claude 分组实测
 
-**归档日期 2026-12-15** · 6 个型号 · 19 家中转站
+**归档日期 2026-12-16** · 6 个型号 · 17 家中转站
 
 按型号列出各站的实测分组。比较探针结果时，可以同时查看回答一致的次数和可比作答总数。
 
@@ -20,63 +20,59 @@
 
 | 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Modelflare · claude-first-topup | 98.24% | 95.71% | 170 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 2.656 / 13.28 |
-| 2 | CheapAI · claude-kiro-特惠 | 100.00% | 89.08% | 43 | 21.4% (6/28) · 2026-12-11 UTC | 3 / 4 | CNY 0.8 / 4 |
-| 3 | Zashmodel · claude-prime | 76.67% | 61.35% | 30 | 20.0% (6/30) · 2026-12-15 UTC | 3 / 4 | CNY 1.12 / 5.6 |
-| 4 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 86.71% | 42 | 26.7% (8/30) · 2026-12-15 UTC | 2 / 4 | CNY 4.8 / 24 |
-| 5 | OAIRoute · Claude Official Relay | 100.00% | 89.57% | 42 | 36.7% (11/30) · 2026-12-15 UTC | 0 / 4 | CNY 1.2 / 6 |
-| 6 | 墨云 API · claude-enterprise | 100.00% | 89.06% | 41 | 100.0% (30/30) · 2026-12-15 UTC | 0 / 4 | CNY 1.6 / 8 |
-| 7 | API 快连 · Claude-Max【主推】 | 100.00% | 89.28% | 41 | 30.0% (9/30) · 2026-12-15 UTC | 0 / 4 | CNY 3.2 / 16 |
-| 8 | WindSky · Claude Coding | 100.00% | 89.08% | 39 | 90.0% (9/10) · 2026-12-15 UTC | 0 / 4 | CNY 2.8 / 14 |
-| 9 | CheapRouter · Claude促销分组 | 100.00% | 89.00% | 39 | 100.0% (4/4) · 2026-12-15 UTC | 0 / 4 | CNY 2.2 / 11 |
-| 10 | Apiporter · Claude\_core | 97.50% | 86.07% | 40 | 36.7% (11/30) · 2026-12-15 UTC | 0 / 4 | CNY 8 / 40 |
-| 11 | 灵渠AI网关 · Claude (官方) | 92.50% | 77.36% | 40 | 83.3% (25/30) · 2026-12-15 UTC | 0 / 4 | USD 1.2 / 6 |
-| 12 | OpenLux · Claude-Code-1 | 70.00% | 57.33% | 40 | 26.7% (8/30) · 2026-12-15 UTC | 0 / 4 | USD 0.70588 / 3.5294 |
-
-### [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/)
-
-| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
-|---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Modelflare · claude-first-topup | 97.41% | 94.00% | 116 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 6.64 / 33.2 |
-| 2 | CheapAI · claude-kiro-特惠 | 100.00% | 84.13% | 42 | 55.0% (11/20) · 2026-12-15 UTC | 3 / 4 | CNY 2 / 10 |
-| 3 | Zashmodel · claude-prime | 73.33% | 58.89% | 30 | 70.0% (14/20) · 2026-12-15 UTC | 3 / 4 | CNY 2.8 / 14 |
-| 4 | 破晓 · Claude max 满血 | 100.00% | 90.69% | 41 | 50.0% (10/20) · 2026-12-15 UTC | 0 / 4 | CNY 12 / 60 |
-| 5 | A6api · marketplace | 85.29% | 68.91% | 34 | 45.0% (9/20) · 2026-12-15 UTC | 0 / 4 | CNY 11.534331 / 57.671656 |
-| 6 | Cloudbridge · Claude-core | 67.50% | 60.80% | 40 | 42.1% (8/19) · 2026-12-15 UTC | 0 / 4 | CNY 31.2 / 156 |
+| 1 | Modelflare · claude-first-topup | 97.89% | 95.12% | 142 | 98.1% (206/210) · 2026-12-16 UTC | 4 / 4 | CNY 2.656 / 13.28 |
+| 2 | CheapAI · claude-kiro-特惠 | 100.00% | 83.13% | 22 | 21.4% (6/28) · 2026-12-11 UTC | 3 / 4 | CNY 0.8 / 4 |
+| 3 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 83.60% | 38 | 26.7% (8/30) · 2026-12-16 UTC | 2 / 4 | CNY 4.8 / 24 |
+| 4 | 墨云 API · claude-enterprise | 100.00% | 84.10% | 40 | 95.0% (19/20) · 2026-12-16 UTC | 0 / 4 | CNY 1.6 / 8 |
+| 5 | API 快连 · Claude-Max【主推】 | 100.00% | 88.86% | 39 | 30.0% (9/30) · 2026-12-16 UTC | 0 / 4 | CNY 3.2 / 16 |
+| 6 | OAIRoute · Claude Official Relay | 100.00% | 88.75% | 38 | 33.3% (10/30) · 2026-12-16 UTC | 0 / 4 | CNY 1.2 / 6 |
+| 7 | Apiporter · Claude\_core | 100.00% | 83.57% | 38 | 26.7% (8/30) · 2026-12-16 UTC | 0 / 4 | CNY 8 / 40 |
+| 8 | WindSky · Claude Coding | 97.30% | 84.88% | 37 | 85.0% (17/20) · 2026-12-16 UTC | 0 / 4 | CNY 2.8 / 14 |
+| 9 | CheapRouter · Claude促销分组 | 94.87% | 84.79% | 39 | 100.0% (4/4) · 2026-12-16 UTC | 0 / 4 | CNY 2.2 / 11 |
+| 10 | 灵渠AI网关 · Claude (官方) | 91.89% | 75.86% | 37 | 80.0% (32/40) · 2026-12-16 UTC | 0 / 4 | USD 1.2 / 6 |
+| 11 | OpenLux · Claude-Code-1 | 82.05% | 57.20% | 39 | 26.7% (8/30) · 2026-12-15 UTC | 0 / 4 | USD 0.70588 / 3.5294 |
 
 ### [Claude Fable 5.2](https://getcheapclaude.dev/models/claude-fable-5-2/)
 
 | 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Modelflare · claude-award | 98.05% | 95.34% | 154 | 99.9% (689/690) · 2026-12-15 UTC | 4 / 4 | CNY 13.28 / 66.4 |
-| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 88.51% | 42 | 暂无结果 | 2 / 4 | CNY 9.6 / 48 |
-| 3 | 墨云 API · claude-enterprise | 100.00% | 89.16% | 40 | 暂无结果 | 0 / 4 | CNY 3.2 / 16 |
-| 4 | Fantasy · Claude-官方Key-1 | 97.50% | 74.32% | 40 | 暂无结果 | 0 / 4 | CNY 16.24 / 81.2 |
-| 5 | 哈吉米 API · Claude Max【满血0注入】① | 82.50% | 61.63% | 40 | 暂无结果 | 0 / 4 | CNY 10 / 50 |
+| 1 | Modelflare · claude-award | 97.45% | 94.76% | 157 | 98.6% (207/210) · 2026-12-16 UTC | 4 / 4 | CNY 13.28 / 66.4 |
+| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 83.42% | 37 | 暂无结果 | 2 / 4 | CNY 9.6 / 48 |
+| 3 | 哈吉米 API · Claude Max【满血0注入】① | 100.00% | 84.44% | 39 | 暂无结果 | 0 / 4 | CNY 10 / 50 |
+| 4 | 墨云 API · claude-enterprise | 100.00% | 86.48% | 39 | 暂无结果 | 0 / 4 | CNY 3.2 / 16 |
+| 5 | Fantasy · Claude-官方Key-1 | 94.74% | — | 19 | 暂无结果 | 0 / 4 | CNY 16.24 / 81.2 |
+
+### [Claude Fable 5.1](https://getcheapclaude.dev/models/claude-fable-5-1/)
+
+| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | Modelflare · claude-first-topup | 97.60% | 94.49% | 125 | 98.2% (324/330) · 2026-12-16 UTC | 4 / 4 | CNY 6.64 / 33.2 |
+| 2 | CheapAI · claude-kiro-特惠 | 100.00% | 79.18% | 21 | 57.7% (15/26) · 2026-12-16 UTC | 3 / 4 | CNY 2 / 10 |
+| 3 | 破晓 · Claude max 满血 | 100.00% | 87.91% | 39 | 55.0% (11/20) · 2026-12-16 UTC | 0 / 4 | CNY 12 / 60 |
+| 4 | Cloudbridge · Claude-core | 92.31% | 72.82% | 39 | 55.0% (11/20) · 2026-12-16 UTC | 0 / 4 | CNY 31.2 / 156 |
 
 ### [Claude Sonnet 5.5](https://getcheapclaude.dev/models/claude-sonnet-5-5/)
 
 | 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Modelflare · claude-first-topup | 97.48% | 93.75% | 119 | 99.3% (149/150) · 2026-12-15 UTC | 4 / 4 | CNY 1.328 / 6.64 |
-| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 84.13% | 42 | 40.0% (12/30) · 2026-12-15 UTC | 2 / 4 | CNY 2.4 / 12 |
-| 3 | 墨云 API · claude-enterprise | 100.00% | 84.33% | 40 | 90.0% (27/30) · 2026-12-15 UTC | 0 / 4 | CNY 0.8 / 4 |
-| 4 | 小丁AI · CC-MAX | 100.00% | 75.35% | 20 | 46.7% (14/30) · 2026-12-13 UTC | 0 / 4 | CNY 2.8 / 14 |
-
-### [Claude Opus 5](https://getcheapclaude.dev/models/claude-opus-5/)
-
-| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
-|---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Modelflare · claude-first-topup | 97.16% | 93.94% | 141 | 99.1% (327/330) · 2026-12-15 UTC | 4 / 4 | CNY 3.32 / 16.6 |
-| 2 | Zashmodel · claude-prime | 76.67% | 61.35% | 30 | 暂无结果 | 3 / 4 | CNY 1.4 / 7 |
-| 3 | IKunCode · cc-kiro | 100.00% | 72.41% | 40 | 暂无结果 | 0 / 4 | CNY 5 / 25 |
+| 1 | Modelflare · claude-first-topup | 98.69% | 95.77% | 153 | 99.3% (149/150) · 2026-12-16 UTC | 4 / 4 | CNY 1.328 / 6.64 |
+| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 100.00% | 83.42% | 37 | 36.7% (11/30) · 2026-12-16 UTC | 2 / 4 | CNY 2.4 / 12 |
+| 3 | 小丁AI · CC-MAX | 100.00% | 83.72% | 39 | 56.7% (17/30) · 2026-12-16 UTC | 0 / 4 | CNY 2.8 / 14 |
+| 4 | 墨云 API · claude-enterprise | 100.00% | 86.99% | 39 | 85.0% (34/40) · 2026-12-16 UTC | 0 / 4 | CNY 0.8 / 4 |
 
 ### [Claude Haiku 5.5](https://getcheapclaude.dev/#claude-haiku-5-5)
 
 | 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | Modelflare · claude-award | 98.65% | 96.13% | 148 | 98.2% (324/330) · 2026-12-15 UTC | 4 / 4 | CNY 0.166 / 0.83 |
-| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 97.62% | 81.38% | 42 | 46.7% (14/30) · 2026-12-15 UTC | 2 / 4 | CNY 0.12 / 0.6 |
+| 1 | Modelflare · claude-award | 97.44% | 94.46% | 117 | 98.4% (443/450) · 2026-12-16 UTC | 4 / 4 | CNY 0.166 / 0.83 |
+| 2 | 智流 FluxLane · Claude-Max｜满血旗舰 | 91.89% | 75.09% | 37 | 30.0% (9/30) · 2026-12-16 UTC | 2 / 4 | CNY 0.12 / 0.6 |
+
+### [Claude Opus 5](https://getcheapclaude.dev/#claude-opus-5)
+
+| 发布名次 | 中转站 | 可用率 | 稳定性 | 样本数 | 探针一致率 | 数据安全等级 | 输入 / 输出 · 每百万 Token |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | Modelflare · claude-first-topup | 97.10% | 94.00% | 138 | 98.1% (206/210) · 2026-12-16 UTC | 4 / 4 | CNY 3.32 / 16.6 |
+| 2 | IKunCode · cc-kiro | 100.00% | — | 6 | 暂无结果 | 0 / 4 | CNY 5 / 25 |
 
 
 ## 如何读懂实测数据
@@ -103,8 +99,8 @@
 
 数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。
 
-[Folkbench](https://folkbench.com/) · [下载当日公开快照（JSON）](https://folkbench.com/data/v1/daily/2026-12-15.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+[Folkbench](https://folkbench.com/) · [下载当日公开快照（JSON）](https://folkbench.com/data/v1/daily/2026-12-16.json) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-`public-a1609764df80256ea6130c25065a8287000b9668cb69aa85b59f896a49e1591b`
+`public-cad10d95ca39dba02585cca1f5dd18d847038ce2bd6d234dfff9778902610fab`
 
 [开源使用与每日更新](DEVELOPMENT.md) · [公开数据](snapshot.json) · [代码许可](LICENSE)
